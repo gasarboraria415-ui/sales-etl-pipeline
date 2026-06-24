@@ -1,0 +1,21 @@
+order_id,customer_name,product,category,quantity,unit_price,order_date,country,status
+1001,John Smith,Wireless Mouse,Electronics,2,19.99,2026-01-05,USA,completed
+1002,Maria Garcia,USB-C Cable,Electronics,5,8.50,2026-01-06,Spain,completed
+1003,  ,Office Chair,Furniture,1,149.99,2026-01-07,Germany,completed
+1004,David Lee,Laptop Stand,Electronics,1,29.99,2026-01-08,USA,pending
+1005,Anna Müller,Desk Lamp,Furniture,3,,2026-01-09,Germany,completed
+1006,Carlos Ruiz,Wireless Mouse,Electronics,1,19.99,2026-01-10,Mexico,cancelled
+1007,Sophie Martin,Notebook Set,Office Supplies,10,4.99,2026-01-11,France,completed
+1008,John Smith,USB-C Cable,Electronics,3,8.50,2026/01/12,USA,completed
+1009,Liu Wei,Office Chair,Furniture,2,149.99,2026-01-13,China,completed
+1010,,Desk Lamp,Furniture,1,24.99,2026-01-14,UK,completed
+1011,Emma Wilson,Laptop Stand,Electronics,2,29.99,2026-01-15,UK,completed
+1012,Carlos Ruiz,Notebook Set,Office Supplies,4,4.99,2026-01-16,Mexico,completed
+1013,Maria Garcia,Office Chair,Furniture,1,149.99,2026-01-17,Spain,refunded
+1014,David Lee,Desk Lamp,Furniture,2,24.99,2026-01-18,USA,completed
+1015,Anna Müller,Wireless Mouse,Electronics,4,19.99,2026-01-19,Germany,completed
+1016,Sophie Martin,Laptop Stand,Electronics,1,29.99,2026-01-20,France,completed
+1017,Liu Wei,USB-C Cable,Electronics,8,8.50,2026-01-21,China,completed
+1018,Emma Wilson,Notebook Set,Office Supplies,6,4.99,2026-01-22,UK,completed
+1019,John Smith,Office Chair,Furniture,1,149.99,2026-01-23,USA,pending
+1020,Carlos Ruiz,Desk Lamp,Furniture,3,24.99,2026-01-24,Mexico,completed

@@ -1,0 +1,14 @@
+country,category,num_orders,total_revenue
+China,Furniture,1,299.98
+USA,Furniture,2,199.97
+USA,Electronics,3,95.47
+Germany,Electronics,1,79.96
+Germany,Furniture,1,74.97
+Mexico,Furniture,1,74.97
+China,Electronics,1,68.0
+UK,Electronics,1,59.98
+France,Office Supplies,1,49.9
+Spain,Electronics,1,42.5
+France,Electronics,1,29.99
+UK,Office Supplies,1,29.94
+Mexico,Office Supplies,1,19.96
